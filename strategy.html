@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>旅游目的地平台 - 旅游攻略</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#F565A9',
+            secondary: '#7B2CBF',
+            neutral: '#F5F5F5',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .search-input {
+        @apply py-3 px-4 rounded-l-full focus:outline-none focus:ring-2 focus:ring-primary/50;
+      }
+      .search-btn {
+        @apply bg-secondary text-white py-3 px-6 rounded-r-full hover:bg-purple-800 transition-colors;
+      }
+      .nav-link {
+        @apply text-gray-700 hover:text-primary font-medium transition-colors pb-2;
+      }
+      .nav-link-active {
+        @apply text-primary border-b-2 border-primary pb-2;
+      }
+      .card {
+        @apply bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow overflow-hidden;
+      }
+      .section-title {
+        @apply text-2xl font-bold mb-6 pb-2 border-b border-gray-200;
+      }
+    }
+  </style>
+</head>
+<body class="bg-neutral font-sans">
+  <!-- 搜索栏区域 -->
+  <header class="bg-gradient-to-r from-primary to-secondary text-white">
+    <div class="container mx-auto px-4 py-6">
+      <div class="flex justify-center">
+        <input type="text" placeholder="搜索目的地/景点/攻略" class="search-input w-1/2 max-w-2xl">
+        <button class="search-btn">
+          <i class="fa fa-search mr-1"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 导航栏区域 -->
+  <nav class="bg-white border-b border-gray-200 sticky top-0 z-10">
+    <div class="container mx-auto px-4 py-4">
+      <div class="flex justify-center space-x-8 overflow-x-auto">
+        <a href="destination.html" class="nav-link text-lg whitespace-nowrap">目的地大全</a>
+        <a href="strategy.html" class="nav-link nav-link-active text-lg whitespace-nowrap">旅游攻略</a>
+        <a href="food.html" class="nav-link text-lg whitespace-nowrap">特色美食</a>
+        <a href="gallery.html" class="nav-link text-lg whitespace-nowrap">风景图库</a>
+        <a href="community.html" class="nav-link text-lg whitespace-nowrap">旅行社区</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 主体内容区域 -->
+  <main class="container mx-auto px-4 py-6">
+    <!-- 旅游攻略板块 -->
+    <section id="strategy">
+      <h2 class="section-title">旅游攻略</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="card">
+          <img src="https://picsum.photos/id/100/600/400" alt="攻略图片" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-bold mb-2">成都三日游攻略</h3>
+            <p class="text-gray-600 text-sm mb-4">从熊猫基地到宽窄巷子，从锦里到武侯祠，三日游成都精华景点全攻略...</p>
+            <div class="flex justify-between items-center text-sm text-gray-500">
+              <span><i class="fa fa-eye mr-1"></i> 2.5k</span>
+              <span><i class="fa fa-heart mr-1"></i> 356</span>
+              <span>3天前</span>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/101/600/400" alt="攻略图片" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-bold mb-2">青城山一日游攻略</h3>
+            <p class="text-gray-600 text-sm mb-4">道教名山青城山，一日游最佳路线规划，轻松玩遍前山后山...</p>
+            <div class="flex justify-between items-center text-sm text-gray-500">
+              <span><i class="fa fa-eye mr-1"></i> 1.8k</span>
+              <span><i class="fa fa-heart mr-1"></i> 289</span>
+              <span>1周前</span>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/102/600/400" alt="攻略图片" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-bold mb-2">九寨沟秋季摄影攻略</h3>
+            <p class="text-gray-600 text-sm mb-4">秋季九寨沟最佳摄影点，色彩斑斓的童话世界拍摄指南...</p>
+            <div class="flex justify-between items-center text-sm text-gray-500">
+              <span><i class="fa fa-eye mr-1"></i> 3.2k</span>
+              <span><i class="fa fa-heart mr-1"></i> 512</span>
+              <span>2周前</span>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/103/600/400" alt="攻略图片" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-bold mb-2">峨眉山金顶观日出攻略</h3>
+            <p class="text-gray-600 text-sm mb-4">最佳观日时间、住宿推荐和登山路线，带你欣赏峨眉山最美日出...</p>
+            <div class="flex justify-between items-center text-sm text-gray-500">
+              <span><i class="fa fa-eye mr-1"></i> 2.1k</span>
+              <span><i class="fa fa-heart mr-1"></i> 432</span>
+              <span>5天前</span>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/104/600/400" alt="攻略图片" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-bold mb-2">都江堰水利工程游览指南</h3>
+            <p class="text-gray-600 text-sm mb-4">了解古代水利奇迹，最佳游览路线和时间安排...</p>
+            <div class="flex justify-between items-center text-sm text-gray-500">
+              <span><i class="fa fa-eye mr-1"></i> 1.5k</span>
+              <span><i class="fa fa-heart mr-1"></i> 298</span>
+              <span>2周前</span>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/105/600/400" alt="攻略图片" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-bold mb-2">乐山大佛游览全攻略</h3>
+            <p class="text-gray-600 text-sm mb-4">从不同角度欣赏大佛，游船与徒步路线对比...</p>
+            <div class="flex justify-between items-center text-sm text-gray-500">
+              <span><i class="fa fa-eye mr-1"></i> 1.9k</span>
+              <span><i class="fa fa-heart mr-1"></i> 367</span>
+              <span>1周前</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8 text-center">
+        <button class="bg-primary text-white py-2 px-6 rounded-full hover:bg-pink-600 transition-colors">查看更多攻略</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="bg-gray-800 text-white py-8 mt-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-lg font-bold mb-4">关于我们</h3>
+          <ul class="space-y-2 text-gray-300">
+            <li><a href="#" class="hover:text-white">公司介绍</a></li>
+            <li><a href="#" class="hover:text-white">团队介绍</a></li>
+            <li><a href="#" class="hover:text-white">联系方式</a></li>
+            <li><a href="#" class="hover:text-white">招聘信息</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-bold mb-4">旅行服务</h3>
+          <ul class="space-y-2 text-gray-300">
+            <li><a href="#" class="hover:text-white">酒店预订</a></li>
+            <li><a href="#" class="hover:text-white">机票预订</a></li>
+            <li><a href="#" class="hover:text-white">景点门票</a></li>
+            <li><a href="#" class="hover:text-white">旅行保险</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-bold mb-4">帮助中心</h3>
+          <ul class="space-y-2 text-gray-300">
+            <li><a href="#" class="hover:text-white">常见问题</a></li>
+            <li><a href="#" class="hover:text-white">用户协议</a></li>
+            <li><a href="#" class="hover:text-white">隐私政策</a></li>
+            <li><a href="#" class="hover:text-white">意见反馈</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-bold mb-4">关注我们</h3>
+          <div class="flex space-x-4 mb-4">
+            <a href="#" class="text-gray-300 hover:text-white"><i class="fa fa-weibo text-xl"></i></a>
+            <a href="#" class="text-gray-300 hover:text-white"><i class="fa fa-wechat text-xl"></i></a>
+            <a href="#" class="text-gray-300 hover:text-white"><i class="fa fa-qq text-xl"></i></a>
+          </div>
+          <p class="text-gray-300 text-sm">订阅我们的新闻通讯</p>
+          <div class="mt-2 flex">
+            <input type="email" placeholder="输入邮箱" class="py-2 px-3 rounded-l text-gray-800 w-full">
+            <button class="bg-primary text-white py-2 px-4 rounded-r">订阅</button>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400 text-sm">
+        <p>© 2023 旅游目的地平台 版权所有</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
